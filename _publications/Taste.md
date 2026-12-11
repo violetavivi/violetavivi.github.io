@@ -6,7 +6,7 @@ permalink: /publication/taste/
 date: 2025/12/01
 venue: "bioRxiv"
 paperurl: "https://www.biorxiv.org/content/biorxiv/early/2025/12/01/2025.11.28.690940.full.pdf"
-citation: "<b>Calleja Solanas, V.</b> and Oscar Godoy"
+citation: "<b>Calleja Solanas, V.</b>, and Oscar Godoy"
 thumbnail: "taste.png"
 gallery1:
   - url: taste.png
