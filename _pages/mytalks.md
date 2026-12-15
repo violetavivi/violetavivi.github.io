@@ -12,6 +12,8 @@ You can reuse them (with attribution) and ask me for other formarts.
 If you think I could give a talk, feel free to invite me :blush: 
 {: .notice}
 
+2026 Dec  ::  Interaction heterogeneity is the architect of community assembly 
+: BES Annual Meeting [Slides](https://github.com/violetavivi/violetavivi.github.io/blob/master/files/26.12.14_BES.pdf){: .btn--research} 
 
 2025 Nov  ::  The effect of temporal variability on the stability of species interactions 
 : IITE Seminar Series [Slides](https://github.com/violetavivi/violetavivi.github.io/blob/master/files/25_nov18_IITE_seminar.pdf){: .btn--research}  [Video](https://youtu.be/yo0bAX4j6TM?si=OsypXVcVj7nqXxVX){: .btn--research}
